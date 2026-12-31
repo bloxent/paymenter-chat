@@ -26,7 +26,7 @@ use Paymenter\Extensions\Others\BloxentChat\Models\Talk;
 #[ExtensionMeta(
     name: 'Chat',
     description: 'Customers talk to you from every page. Your pages answer first, then your team, with cart, bills and servers of the person beside the talk.',
-    version: '1.0.0',
+    version: '1.0.1',
     author: 'Bloxent by Zrzur',
     url: 'https://github.com/bloxent/paymenter-chat',
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48bWFzayBpZD0idCI+PHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSIzMyIgeT0iNDUiIHdpZHRoPSI5NCIgaGVpZ2h0PSI2NiIgcng9IjIyIiBmaWxsPSIjMDAwIi8+PC9tYXNrPjxnIG1hc2s9InVybCgjdCkiPjxyZWN0IHg9IjgiIHk9IjEwIiB3aWR0aD0iODQiIGhlaWdodD0iNTgiIHJ4PSIxNiIgZmlsbD0iIzhFODdFMCIvPjxwYXRoIGQ9Ik0yOCA2NFY4M0w1MCA2NFoiIGZpbGw9IiM4RTg3RTAiIHN0cm9rZT0iIzhFODdFMCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9nPjxyZWN0IHg9IjQwIiB5PSI1MiIgd2lkdGg9IjgwIiBoZWlnaHQ9IjUyIiByeD0iMTYiIGZpbGw9IiNGMkFCNjIiLz48cGF0aCBkPSJNMTAwIDEwMFYxMTlMNzggMTAwWiIgZmlsbD0iI0YyQUI2MiIgc3Ryb2tlPSIjRjJBQjYyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI2MiIgY3k9Ijc4IiByPSI1LjUiIGZpbGw9IiM3QTRBMUMiLz48Y2lyY2xlIGN4PSI4MCIgY3k9Ijc4IiByPSI1LjUiIGZpbGw9IiM3QTRBMUMiLz48Y2lyY2xlIGN4PSI5OCIgY3k9Ijc4IiByPSI1LjUiIGZpbGw9IiM3QTRBMUMiLz48cmVjdCB4PSIyNCIgeT0iMjYiIHdpZHRoPSI0NCIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRUFFNkZDIi8+PC9zdmc+',
